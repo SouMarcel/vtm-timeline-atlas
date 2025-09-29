@@ -1,0 +1,105 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [12.4964, 41.9028]
+      },
+      "properties": {
+        "title": "Fundação do Camarilla em Roma",
+        "date_start": "1450-08-15",
+        "date_end": "1450-08-15",
+        "is_canonical": true,
+        "clans": ["Ventrue", "Toreador"],
+        "tags": ["fundacao", "camarilla", "politica"],
+        "references": [
+          {
+            "book": "Vampire: The Masquerade - Core Rulebook",
+            "year": "1991",
+            "page": "28",
+            "canonical": true
+          }
+        ],
+        "summary": "Os clãs Ventrue e Toreador estabelecem as bases da Camarilla em Roma, após séculos de conflitos com o Sabbat.",
+        "createdBy": "admin"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [2.3522, 48.8566]
+      },
+      "properties": {
+        "title": "Corte de Paris - Ascensão dos Toreador",
+        "date_start": "1650-01-01",
+        "date_end": "1650-12-31",
+        "is_canonical": true,
+        "clans": ["Toreador"],
+        "tags": ["corte", "arte", "cultura"],
+        "references": [
+          {
+            "book": "Clanbook: Toreador",
+            "year": "1995",
+            "page": "45",
+            "canonical": true
+          }
+        ],
+        "summary": "Os Toreador estabelecem sua corte mais influente em Paris, tornando a cidade um centro cultural vampírico.",
+        "createdBy": "admin"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-0.1276, 51.5074]
+      },
+      "properties": {
+        "title": "Grande Incêndio de Londres - Conflito Sabbat",
+        "date_start": "1666-09-02",
+        "date_end": "1666-09-06",
+        "is_canonical": true,
+        "clans": ["Sabbat", "Tremere"],
+        "tags": ["batalha", "sabbat", "fogo"],
+        "references": [
+          {
+            "book": "London by Night",
+            "year": "1995",
+            "page": "12",
+            "canonical": true
+          }
+        ],
+        "summary": "O Grande Incêndio de Londres é parcialmente atribuído a conflitos entre Sabbat e Camarilla, com os Tremere envolvidos.",
+        "createdBy": "admin"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-74.006, 40.7128]
+      },
+      "properties": {
+        "title": "Estabelecimento do Principado de Nova York",
+        "date_start": "1783-09-03",
+        "date_end": "1783-09-03",
+        "is_canonical": true,
+        "clans": ["Ventrue", "Brujah"],
+        "tags": ["principado", "fundacao", "america"],
+        "references": [
+          {
+            "book": "New York by Night",
+            "year": "1996",
+            "page": "8",
+            "canonical": true
+          }
+        ],
+        "summary": "Após a independência americana, os Ventrue estabelecem formalmente o Principado de Nova York.",
+        "createdBy": "admin"
+      }
+    }
+  ]
+}

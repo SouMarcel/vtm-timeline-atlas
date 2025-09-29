@@ -1,0 +1,114 @@
+### Health Check
+GET http://localhost:5000/api/health
+
+### ===========================================
+### TESTES DE EVENTOS
+### ===========================================
+
+### 1. Buscar todos os eventos (sem filtros)
+GET http://localhost:5000/api/events
+
+### 2. Filtrar eventos por ano específico (1650)
+GET http://localhost:5000/api/events?year=1650
+
+### 3. Filtrar eventos por bounding box (Europa)
+GET http://localhost:5000/api/events?bbox=-10,35,30,60
+
+### 4. Filtrar eventos por clã
+GET http://localhost:5000/api/events?clans=Ventrue,Toreador
+
+### 5. Filtrar eventos por tags
+GET http://localhost:5000/api/events?tags=political
+
+### 6. Filtro combinado (ano + bbox + clãs)
+GET http://localhost:5000/api/events?year=1650&bbox=-10,35,30,60&clans=Ventrue
+
+### 7. Criar novo evento
+POST http://localhost:5000/api/events
+Content-Type: application/json
+
+{
+  "title": "Concílio de Viena",
+  "location": {
+    "type": "Point",
+    "coordinates": [16.3738, 48.2082]
+  },
+  "date_start": 1515,
+  "date_end": 1515,
+  "clans": ["Tremere", "Ventrue"],
+  "tags": ["political", "conclave"],
+  "summary": "Reunião extraordinária do Camarilla em Viena para decidir o destino dos Tremere.",
+  "references": [
+    {
+      "title": "Vampire: The Masquerade - Clanbook Tremere",
+      "url": "https://example.com"
+    }
+  ]
+}
+
+### 8. Buscar evento por ID (substitua <EVENT_ID> por um ID real)
+GET http://localhost:5000/api/events/<EVENT_ID>
+
+### 9. Atualizar evento (substitua <EVENT_ID>)
+PUT http://localhost:5000/api/events/<EVENT_ID>
+Content-Type: application/json
+
+{
+  "summary": "Resumo atualizado do evento"
+}
+
+### 10. Deletar evento (substitua <EVENT_ID>)
+DELETE http://localhost:5000/api/events/<EVENT_ID>
+
+### ===========================================
+### TESTES DE TERRITÓRIOS
+### ===========================================
+
+### 11. Buscar todos os territórios
+GET http://localhost:5000/api/territories
+
+### 12. Filtrar territórios por ano
+GET http://localhost:5000/api/territories?year=1650
+
+### 13. Filtrar territórios por clã
+GET http://localhost:5000/api/territories?clan=Ventrue
+
+### 14. Filtrar territórios por bounding box
+GET http://localhost:5000/api/territories?bbox=-10,35,30,60
+
+### 15. Criar novo território
+POST http://localhost:5000/api/territories
+Content-Type: application/json
+
+{
+  "name": "Principado de Viena",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [[
+      [16.2, 48.1],
+      [16.5, 48.1],
+      [16.5, 48.3],
+      [16.2, 48.3],
+      [16.2, 48.1]
+    ]]
+  },
+  "clan": "Ventrue",
+  "date_start": 1500,
+  "date_end": 1700,
+  "color": "#1a5490",
+  "description": "Território controlado pelo Príncipe Ventrue de Viena"
+}
+
+### 16. Buscar território por ID (substitua <TERRITORY_ID>)
+GET http://localhost:5000/api/territories/<TERRITORY_ID>
+
+### 17. Atualizar território (substitua <TERRITORY_ID>)
+PUT http://localhost:5000/api/territories/<TERRITORY_ID>
+Content-Type: application/json
+
+{
+  "color": "#ff0000"
+}
+
+### 18. Deletar território (substitua <TERRITORY_ID>)
+DELETE http://localhost:5000/api/territories/<TERRITORY_ID>
